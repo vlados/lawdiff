@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-30T18:43:25+00:00",
+    "generated_at": "2026-12-02T01:38:24+00:00",
     "count": 427,
     "laws": [
         {
@@ -438,8 +438,8 @@
             "caption": "ЗАКОН за омбудсмана",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-06-05",
-            "start_date": "2026-06-05",
+            "publ_date": "2026-12-01",
+            "start_date": "2026-12-05",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-ombudsmana.json"
@@ -1465,8 +1465,8 @@
             "caption": "ЗАКОН за чужденците в Република България",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-06-16",
-            "start_date": "2026-06-20",
+            "publ_date": "2026-12-01",
+            "start_date": "2026-12-05",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-chuzhdencite-v-republika-balgariya.json"
@@ -2349,8 +2349,8 @@
             "caption": "ЗАКОН за здравното осигуряване",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-07-28",
-            "start_date": "2026-01-01",
+            "publ_date": "2026-12-01",
+            "start_date": "2026-12-05",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-zdravnoto-osiguryavane.json"
@@ -2388,8 +2388,8 @@
             "caption": "ЗАКОН за българските лични документи (Загл. изм. - ДВ, бр. 82 от 2009 г.)",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2025-06-27",
-            "start_date": "2025-07-01",
+            "publ_date": "2026-12-01",
+            "start_date": "2026-12-05",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-balgarskite-lichni-dokumenti-zagl-izm-dv-br-82-ot-2009-g.json"
@@ -4130,8 +4130,8 @@
             "caption": "ЗАКОН за Министерството на вътрешните работи",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-07-21",
-            "start_date": "2026-07-25",
+            "publ_date": "2026-12-01",
+            "start_date": "2026-12-05",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-ministerstvoto-na-vatreshnite-raboti.json"
@@ -4377,8 +4377,8 @@
             "caption": "ЗАКОН за трудовата миграция и трудовата мобилност",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2025-06-27",
-            "start_date": "2025-07-01",
+            "publ_date": "2026-12-01",
+            "start_date": "2026-12-05",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-trudovata-migraciya-i-trudovata-mobilnost.json"
