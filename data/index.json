@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-08T17:52:31+00:00",
+    "generated_at": "2026-12-09T20:14:24+00:00",
     "count": 427,
     "laws": [
         {
@@ -1244,8 +1244,8 @@
             "caption": "ЗАКОН за местните данъци и такси",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-06-16",
-            "start_date": "2026-06-20",
+            "publ_date": "2026-12-08",
+            "start_date": "2027-01-01",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-mestnite-danaci-i-taksi.json"
@@ -1738,8 +1738,8 @@
             "caption": "ЗАКОН за движението по пътищата",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-06-16",
-            "start_date": "2026-06-20",
+            "publ_date": "2026-12-08",
+            "start_date": "2027-01-01",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-dvizhenieto-po-patishtata.json"
@@ -2752,8 +2752,8 @@
             "caption": "ЗАКОН за акцизите и данъчните складове",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-09-30",
-            "start_date": "2026-10-01",
+            "publ_date": "2026-12-08",
+            "start_date": "2027-01-01",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-akcizite-i-danachnite-skladove.json"
@@ -2973,8 +2973,8 @@
             "caption": "ЗАКОН за данък върху добавената стойност",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-07-31",
-            "start_date": "2026-08-01",
+            "publ_date": "2026-12-08",
+            "start_date": "2027-01-01",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-danak-varhu-dobavenata-stoynost.json"
@@ -3025,8 +3025,8 @@
             "caption": "ЗАКОН за данъците върху доходите на физическите лица",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-09-15",
-            "start_date": "2026-01-01",
+            "publ_date": "2026-12-08",
+            "start_date": "2027-01-01",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-danacite-varhu-dohodite-na-fizicheskite-lica.json"
@@ -3090,8 +3090,8 @@
             "caption": "ЗАКОН за корпоративното подоходно облагане",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-06-16",
-            "start_date": "2026-06-20",
+            "publ_date": "2026-12-08",
+            "start_date": "2027-01-01",
             "end_date": null,
             "version": null,
             "file": "laws/zakon-za-korporativnoto-podohodno-oblagane.json"

@@ -1,7 +1,7 @@
 {
     "topic": "ieps",
     "topic_label": "Индивидуални електрически превозни средства",
-    "generated_at": "2026-12-08T17:52:33+00:00",
+    "generated_at": "2026-12-09T20:14:26+00:00",
     "count": 1,
     "node_count": 77,
     "criteria": {
@@ -25,13 +25,13 @@
             "caption": "ЗАКОН за движението по пътищата",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-06-16",
-            "start_date": "2026-06-20",
+            "publ_date": "2026-12-08",
+            "start_date": "2027-01-01",
             "end_date": null,
             "version": null,
             "matched_nodes": 34,
             "exported_nodes": 77,
-            "total_nodes_in_law": 2325,
+            "total_nodes_in_law": 2326,
             "file": "laws/zakon-za-dvizhenieto-po-patishtata.json",
             "full_text": "data/laws/zakon-za-dvizhenieto-po-patishtata.json"
         }
