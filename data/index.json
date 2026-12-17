@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-16T16:51:48+00:00",
+    "generated_at": "2026-12-17T12:38:09+00:00",
     "count": 427,
     "laws": [
         {
@@ -4338,8 +4338,8 @@
             "caption": "ЗАКОН за счетоводството",
             "type": 4,
             "is_actual": true,
-            "publ_date": "2026-12-15",
-            "start_date": "2027-01-01",
+            "publ_date": "2026-12-16",
+            "start_date": "2026-12-20",
             "end_date": "2026-03-10",
             "version": null,
             "file": "laws/zakon-za-schetovodstvoto.json"
