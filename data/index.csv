@@ -52,7 +52,7 @@ unique_id,code,slug,caption,type,is_actual,publ_date,start_date,end_date,version
 9701,40409,zakon-za-advokaturata,"ЗАКОН за адвокатурата",4,true,2026-11-24,2026-11-28,,,laws/zakon-za-advokaturata.json
 9704,4041,zakon-za-normativnite-aktove,"ЗАКОН за нормативните актове",4,true,2026-03-27,2026-03-31,,,laws/zakon-za-normativnite-aktove.json
 9724,4042,zakon-za-grazhdanskoto-vazduhoplavane,"ЗАКОН за гражданското въздухоплаване",4,true,2026-04-01,2026-04-16,,,laws/zakon-za-grazhdanskoto-vazduhoplavane.json
-9731,40426,zakon-za-zdraveto,"ЗАКОН за здравето",4,true,2026-07-28,2026-08-01,,,laws/zakon-za-zdraveto.json
+9731,40426,zakon-za-zdraveto,"ЗАКОН за здравето",4,true,2026-12-18,2026-12-22,,,laws/zakon-za-zdraveto.json
 9777,40453,zakon-za-opazvane-na-obshtestveniya-red-pri-provezhdaneto-na-sportni-meropriyatiya,"ЗАКОН за опазване на обществения ред при провеждането на спортни мероприятия",4,true,2020-03-22,2020-03-22,,,laws/zakon-za-opazvane-na-obshtestveniya-red-pri-provezhdaneto-na-sportni-meropriyatiya.json
 9779,40455,zakon-za-zashtita-na-lica-zastrasheni-vav-vrazka-s-nakazatelno-proizvodstvo,"ЗАКОН за защита на лица, застрашени във връзка с наказателно производство",4,true,2026-07-21,2026-07-25,,,laws/zakon-za-zashtita-na-lica-zastrasheni-vav-vrazka-s-nakazatelno-proizvodstvo.json
 9782,40458,zakon-za-mediaciyata,"ЗАКОН за медиацията",4,true,2025-07-08,2025-07-12,,,laws/zakon-za-mediaciyata.json
