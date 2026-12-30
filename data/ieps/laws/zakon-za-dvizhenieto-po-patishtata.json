@@ -9,11 +9,11 @@
     "base": "NARH",
     "is_actual": true,
     "publ_year": 2026,
-    "publ_date": "2026-12-08",
+    "publ_date": "2026-12-29",
     "start_date": "2027-01-01",
     "end_date": null,
     "act_date": "1999-03-05",
-    "dv": 110,
+    "dv": 117,
     "version": null,
     "celex": null,
     "doc_lead": null,
@@ -23,8 +23,8 @@
         "unique_id": 11110,
         "db_index": 0
     },
-    "fetched_at": "2026-12-09",
-    "processed_at": "2026-12-09",
+    "fetched_at": "2026-12-30",
+    "processed_at": "2026-12-30",
     "ieps": {
         "matched_paths": [
             "ДОП/§6/Т11",

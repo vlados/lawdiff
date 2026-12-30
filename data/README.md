@@ -11,7 +11,7 @@ Generated daily from APIS.BG and committed to this repository.
 Each law file includes the structured tree of articles, paragraphs, and items
 as parsed by `App\Services\LawTreeProcessor`, with text rendered as Markdown.
 
-**Total laws:** 430
+**Total laws:** 431
 
 ## Consuming the data
 
