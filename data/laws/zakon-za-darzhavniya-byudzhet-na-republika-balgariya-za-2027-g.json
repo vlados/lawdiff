@@ -22,8 +22,8 @@
         "unique_id": 7365510,
         "db_index": 0
     },
-    "fetched_at": "2026-12-24",
-    "processed_at": "2026-12-24",
+    "fetched_at": "2027-01-01",
+    "processed_at": "2027-01-01",
     "nodes": [
         {
             "path": "ЧЛ1",
@@ -4885,7 +4885,7 @@
             "field_type": 8,
             "level": 0,
             "sort_order": 14,
-            "has_in_links": false,
+            "has_in_links": true,
             "is_orphaned": false,
             "text_markdown": "Чл. 15.",
             "children": [
@@ -4898,7 +4898,7 @@
                     "field_type": 8,
                     "level": 1,
                     "sort_order": 542,
-                    "has_in_links": false,
+                    "has_in_links": true,
                     "is_orphaned": false,
                     "text_markdown": "Приема бюджета на Министерството на здравеопазването за 2027 г., както следва:\n\n    №\n\n  Показатели\n\n  Сума\n\n(хил. евро)\n\n      1\n\n  2\n\n    I.\n\n  ПРИХОДИ, ПОМОЩИ И ДАРЕНИЯ\n\n  22 175,4",
                     "children": [
@@ -4911,7 +4911,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 543,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "*Неданъчни приходи*\n\n  22 175,4",
                             "children": []
@@ -4925,7 +4925,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 544,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "1.\n\n  Държавни такси\n\n  16 264,2",
                             "children": []
@@ -4939,7 +4939,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 545,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.\n\n  Приходи и доходи от собственост\n\n  4 970,4",
                             "children": []
@@ -4953,7 +4953,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 546,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "3.\n\n  Глоби, санкции и наказателни лихви\n\n  1 022,6",
                             "children": []
@@ -4967,7 +4967,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 547,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "4.\n\n  Други приходи\n\n  -81,8\n\n    II.\n\n  РАЗХОДИ\n\n  724 948,7",
                             "children": []
@@ -4981,7 +4981,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 548,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "*Текущи разходи*\n\n  696 243,7\n\n     в т.ч.",
                             "children": []
@@ -4995,7 +4995,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 549,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "1.\n\n  Персонал\n\n  344 497,2",
                             "children": []
@@ -5009,7 +5009,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 550,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.\n\n  Субсидии и други текущи трансфери\n\n  193 841,8",
                             "children": []
@@ -5023,7 +5023,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 551,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.1.\n\n  Субсидии и други текущи трансфери за нефинансови предприятия\n\n  189 904,9",
                             "children": []
@@ -5037,7 +5037,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 552,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.2.\n\n  Субсидии и други текущи трансфери за юридически лица с нестопанска цел\n\n  3 936,9\n\n     в т.ч.",
                             "children": []
@@ -5051,7 +5051,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 553,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.2.1.\n\n  *Български Червен кръст, в т.ч.:*\n\n  3 936,9",
                             "children": []
@@ -5065,7 +5065,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 554,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.2.1.1.\n\n  *Планинска спасителна служба при Български Червен кръст*\n\n  1 374,6",
                             "children": []
@@ -5079,7 +5079,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 555,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "3.\n\n  Текущи трансфери, обезщетения и помощи за домакинствата\n\n  11 248,4",
                             "children": []
@@ -5093,7 +5093,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 556,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "*Капиталови разходи*\n\n  28 705,0",
                             "children": []
@@ -5107,7 +5107,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 557,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "1.\n\n  Придобиване на дълготрайни активи и основен ремонт\n\n  23 051,6",
                             "children": []
@@ -5121,7 +5121,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 558,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.\n\n  Капиталови трансфери\n\n  5 653,4\n\n     в т.ч.",
                             "children": []
@@ -5135,7 +5135,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 559,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.1.\n\n  Български Червен кръст\n\n  1 380,5\n\n    III.\n\n  БЮДЖЕТНИ ВЗАИМООТНОШЕНИЯ (ТРАНСФЕРИ) - (+/-)\n\n  698 634,3",
                             "children": []
@@ -5149,7 +5149,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 560,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "*Бюджетно взаимоотношение с централния бюджет (+/-)*\n\n  724 766,5",
                             "children": []
@@ -5163,7 +5163,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 561,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "*Бюджетни взаимоотношения с други бюджетни организации (+/-)*\n\n  -26 132,2",
                             "children": []
@@ -5177,7 +5177,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 562,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "1.\n\n  Получени трансфери (+)\n\n  6 610,6",
                             "children": []
@@ -5191,7 +5191,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 563,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "1.1.\n\n  \\- от Държавното обществено осигуряване\n\n  1 610,6",
                             "children": []
@@ -5205,7 +5205,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 564,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.\n\n  Предоставени трансфери (-)\n\n  -32 742,8",
                             "children": []
@@ -5219,7 +5219,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 565,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "2.1.\n\n  \\- за Националната здравноосигурителна каса\n\n  -32 742,8\n\n    IV.\n\n  БЮДЖЕТНО САЛДО (І-ІІ+ІІІ)\n\n  -4 139,0\n\n    V.\n\n  ОПЕРАЦИИ В ЧАСТТА НА ФИНАНСИРАНЕТО - НЕТО\n\n  4 139,0",
                             "children": []
@@ -5233,7 +5233,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 566,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "*Предоставени кредити (нето)*\n\n  3 755,5",
                             "children": []
@@ -5247,7 +5247,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 567,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "1.\n\n  Възстановени главници по предоставени лихвени заеми (+)\n\n  3 755,5",
                             "children": []
@@ -5261,7 +5261,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 568,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "Предоставена възмездна финансова помощ (нето)\n\n  383,5",
                             "children": []
@@ -5275,7 +5275,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 569,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "1.\n\n  Възстановени суми по възмездна финансова помощ (+)\n\n  383,5",
                             "children": []
@@ -5291,7 +5291,7 @@
                     "field_type": 8,
                     "level": 1,
                     "sort_order": 570,
-                    "has_in_links": false,
+                    "has_in_links": true,
                     "is_orphaned": false,
                     "text_markdown": "Утвърждава разпределение на разходите по ал. 1 по области на политики и бюджетни програми, както следва:\n\n   №\n\n  Наименование на областта на политика/бюджетната програма\n\n  Сума\n\n(хил. евро)\n\n     1\n\n  2",
                     "children": [
@@ -5304,7 +5304,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 571,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "Политика в областта на промоцията, превенцията и контрола на общественото здраве\n\n  86 041,8",
                             "children": []
@@ -5318,7 +5318,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 572,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "Политика в областта на диагностиката и лечението\n\n  590 264,3",
                             "children": []
@@ -5332,7 +5332,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 573,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "Политика в областта на лекарствените продукти и медицинските изделия\n\n  25 793,9",
                             "children": []
@@ -5346,7 +5346,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 574,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "Бюджетна програма \"Администрация\"\n\n  22 848,7\n\n     Всичко:\n\n  724 948,7",
                             "children": []
@@ -5362,7 +5362,7 @@
                     "field_type": 8,
                     "level": 1,
                     "sort_order": 575,
-                    "has_in_links": false,
+                    "has_in_links": true,
                     "is_orphaned": false,
                     "text_markdown": "Утвърждава максималните размери на ангажиментите за разходи, които могат да бъдат поети през 2027 г., и максималните размери на новите задължения за разходи, които могат да бъдат натрупани през 2027 г. от Министерството на здравеопазването, както следва:\n\n   №\n\n  Показатели\n\n  Сума\n\n(хил. евро)\n\n     1\n\n  2",
                     "children": [
@@ -5375,7 +5375,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 576,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "Максимален размер на ангажиментите за разходи, които могат да бъдат поети през 2027 г.\n\n  379 274,8",
                             "children": []
@@ -5389,7 +5389,7 @@
                             "field_type": 8,
                             "level": 2,
                             "sort_order": 577,
-                            "has_in_links": false,
+                            "has_in_links": true,
                             "is_orphaned": false,
                             "text_markdown": "Максимален размер на новите задължения за разходи, които могат да бъдат натрупани през 2027 г.\n\n  379 274,8",
                             "children": []
@@ -5405,7 +5405,7 @@
                     "field_type": 8,
                     "level": 1,
                     "sort_order": 578,
-                    "has_in_links": false,
+                    "has_in_links": true,
                     "is_orphaned": false,
                     "text_markdown": "Министерството на здравеопазването предоставя възмездно на държавни и общински лечебни заведения – търговски дружества, и на лечебни заведения – търговски дружества със смесено държавно и общинско участие в капитала, средства от Револвиращия инвестиционен фонд по проект \"Реформа в здравния сектор – заем БУЛ 4565\" за закупуване през 2027 г. на медицинска апаратура и други дълготрайни активи въз основа на сключени договори за възстановяване на предоставените средства на месечни вноски.",
                     "children": []
@@ -5419,7 +5419,7 @@
                     "field_type": 8,
                     "level": 1,
                     "sort_order": 579,
-                    "has_in_links": false,
+                    "has_in_links": true,
                     "is_orphaned": false,
                     "text_markdown": "Предоставяните средства по реда на ал. 4 са до размера на възстановените и неизразходвани средства от минали години и текущо възстановяваните през 2027 г. постъпления по Револвиращия инвестиционен фонд по проект \"Реформа в здравния сектор – заем БУЛ 4565\".",
                     "children": []
